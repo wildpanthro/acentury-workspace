@@ -1,0 +1,33 @@
+# Never commit recordings, video or large binaries. Originals live in cloud storage.
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+*.psd
+*.ai
+*.indd
+
+# Raw PDFs belong in cloud storage; convert to text in sources/.
+sources/**/*.pdf
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Site build output
+site/node_modules/
+site/.next/
+site/out/
+site/.vercel/
+site/.env*.local
+site/next-env.d.ts

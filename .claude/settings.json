@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "company-marketing": {
+      "source": {
+        "source": "github",
+        "repo": "YOUR-ORG/marketing-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "marketing-skills@company-marketing": true
+  }
+}
